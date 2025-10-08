@@ -1,1 +1,37 @@
+# Ignore the virtual environment directory
 myenv/
+
+# Ignore Python bytecode files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environment configurations (if you use other tools)
+venv/
+env/
+
+# Ignore test/coverage reports
+*.cover
+*.hypothesis/
+.coverage
+nosetests.xml
+coverage.xml
+
+# Ignore IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Ignore Python distribution / packaging files
+*.egg-info/
+*.dist-info/
+*.egg
+*.tar.gz
+*.zip
+
+# Ignore logs
+*.log
+
+# Ignore database files
+*.sqlite3
